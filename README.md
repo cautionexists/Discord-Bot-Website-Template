@@ -1,6 +1,6 @@
-# Discord Bot Website Template! - Degisned and made by FURY!
+# Discord Bot Website Template! - Degisned and made by CAUTION!
 
- Cool and beautiful looking website made with ❤️! [Live Demo](https://kacktide.github.io/Discord-Bot-Website-Template/).
+ Cool and beautiful looking website made with ❤️! 
  
 Built with HTML, CSS & Javascript!
 
@@ -64,7 +64,7 @@ The above statement might not be added easily due to my irl work sorry 😧
 
 
 ``` 
-git clone https://github.com/Kacktide/Discord-Bot-Website-Template.git
+git clone https://github.com/cautionexists/Discord-Bot-Website-Template
 ```
 
 
@@ -81,10 +81,8 @@ git clone https://github.com/Kacktide/Discord-Bot-Website-Template.git
   1. Go to `index.html`.
   2. Go to head and you can find a html comment for SEO / Embeded Links
   3. Replace the sample text to fit your needs!
-> Or go to [My Meta Tags Generator Page](https://kacktide.github.io/meta-tags-generator/) and replace the existing one 
 
-
-If you need any help you can contact via discord @kacktide
+If you need any help you can contact via discord @cautionexists
 
 
 Please give a ⭐ if you like this project. It's totally free and costs nothing!
