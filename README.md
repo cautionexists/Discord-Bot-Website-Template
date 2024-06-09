@@ -75,7 +75,7 @@ git clone https://github.com/cautionexists/Discord-Bot-Website-Template
 
  **SEO**
  
-![image](https://github.com/Kacktide/Discord-Bot-Website-Template/assets/70317531/a04489c7-a918-4aa0-8a50-95356a45a466)
+![image](https://github-production-user-asset-6210df.s3.amazonaws.com/140883585/337998873-b22176e0-d43c-4ecc-848b-d54363fab796.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240609%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240609T182948Z&X-Amz-Expires=300&X-Amz-Signature=bab54d24775f74077fc7c47935769c0e70223a857bd0c15cba27dab342ed14b4&X-Amz-SignedHeaders=host&actor_id=140883585&key_id=0&repo_id=812729234)
 
  > How to edit(Steps)
   1. Go to `index.html`.
