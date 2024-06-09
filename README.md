@@ -1,6 +1,6 @@
 # Discord Bot Website Template! - Degisned and made by CAUTION!
 
- Cool and beautiful looking website made with ❤️! 
+ Cool and beautiful looking website made with ❤️! [LIVE](https://cautionexists.github.io/Discord-Bot-Website-Template/)
  
 Built with HTML, CSS & Javascript!
 
